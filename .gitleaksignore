@@ -1,0 +1,2 @@
+# Firebase user ID (an account identifier, not a secret) in the RTDB rules
+database.rules.json:generic-api-key:5
