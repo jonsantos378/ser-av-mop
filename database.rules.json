@@ -1,0 +1,10 @@
+{
+  "rules": {
+    "phases": {
+      ".read": true,
+      ".write": "auth != null && auth.uid === 'ZzOns2KeGvaz0c57PnQCJlCRJae2'"
+    },
+    ".read": false,
+    ".write": false
+  }
+}
